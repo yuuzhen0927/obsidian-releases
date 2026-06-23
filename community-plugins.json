@@ -35160,4 +35160,12 @@
     "description": "Prevents wide Mermaid diagrams from breaking during PDF/HTML export. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "fyaic/Mermaid-Export-Fit-Plugin"
   }
+,
+  {
+    "id": "kb-ai-assistant",
+    "name": "KB AI Assistant",
+    "author": "Yuzhen",
+    "description": "Personal knowledge base AI assistant with streaming chat, markdown rendering, multi-session, and DeepSeek integration.",
+    "repo": "yuuzhen0927/kb-ai-assistant"
+  }
 ]
